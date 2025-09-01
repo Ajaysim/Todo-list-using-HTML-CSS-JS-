@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project1.css">
+    <title>Document</title>
+</head>
+<body>
+
+<div class="container">
+         <div class="header">
+         <h1 class="title">Todo List</h1>
+        </div>
+        <div class="input-group">
+            <input type="text" class="todo-input" placeholder="Add a new Task...">
+            <button class="add-button" id="addbutton">Add</button>
+        </div>
+        <div class="search-container">
+            <input type="text" class="search-input" id="Search-Input" placeholder="Search tasks..">
+            <span class="search-icon">🔍</span>
+
+        </div>
+        <ul class="todo-list" id="todoList">
+            
+        </ul>
+         <div class="empty-state" id="empty-state">
+            <div class="empty-state-icon">
+               📝
+            </div>
+            <p clas="empty-state-text">
+                No task yet. Add a new task to get started!
+            </p>
+         </div>
+</div>
+    <script src="project1.js"></script>     
+</body>
+</html>
